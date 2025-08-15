@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  sftp:
+    image: atmoz/sftp
+    ports:
+      - "2222:22"
+    volumes:
+      - ./upload:/home/testuser/upload
+    command: testuser:password:1001
